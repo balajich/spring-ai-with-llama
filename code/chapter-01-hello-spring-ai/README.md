@@ -112,9 +112,8 @@ spring:
   ai:
     ollama:
       chat:
-        options:
-          model: mistral        # or llama3.2, phi3:mini, gemma2
-          temperature: 0.3
+        model: mistral        # or llama3.2, phi3:mini, gemma2
+        temperature: 0.3
 ```
 
 Pull the model first, then restart the app:
